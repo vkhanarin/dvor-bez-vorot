@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Двор без ворот — веб-презентация игры по треку COW и интерактивное сравнение двора в двух временах.">
+  <meta name="theme-color" content="#181b16">
+  <title>Двор без ворот · продукт из песни</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="slides.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#home">Двор без ворот</a>
+    <div class="top-actions">
+      <button id="contents-button" type="button">Слайды</button>
+      <button id="fullscreen" type="button">На весь экран</button>
+    </div>
+  </header>
+
+  <main id="deck">
+    <section class="slide cover" id="home" data-title="Обложка">
+      <div class="cover-copy">
+        <p class="eyebrow">Продукт из песни / COW</p>
+        <h1 tabindex="-1">Двор<br>без ворот</h1>
+        <p class="lead">Игра о том, как меняется знакомое место, пока мы взрослеем.</p>
+        <div class="cover-actions">
+          <a class="button primary" href="#song">Начать показ</a>
+          <a href="#scene">Сравнить двор</a>
+        </div>
+        <p class="byline">Владислав Ханарин</p>
+      </div>
+      <figure class="cover-image"><img src="./cover.webp" alt="Вечерний фасад жилого дома. В глубине двора горят окна." fetchpriority="high"><figcaption>Двор и свет в окнах</figcaption></figure>
+    </section>
+
+    <section class="slide spread" id="song" data-title="Песня и анализ" hidden>
+      <div class="slide-intro">
+        <p class="eyebrow">Исходник</p>
+        <h2 tabindex="-1">COW</h2>
+        <p class="artist">FRIENDLY THUG 52 NGG</p>
+        <button id="load-song" class="button primary" type="button" aria-expanded="false" aria-controls="song-player">Включить трек</button>
+        <div id="song-player" hidden></div>
+        <p class="song-link"><a href="https://music.apple.com/us/album/cow-single/1882069362" target="_blank" rel="noopener">Открыть в Apple Music</a></p>
+      </div>
+      <div class="song-notes">
+        <img src="./windows.webp" alt="Окна многоквартирного дома под пасмурным небом" loading="eager">
+        <div>
+          <p class="eyebrow">Анализ нейросети</p>
+          <h3>Свет в окне. Площадка без ворот.</h3>
+          <p>Герой сопоставляет нынешнюю жизнь с детством в старой квартире и во дворе. Из этого разбора вырос главный образ игры: пустая площадка, где два рюкзака обозначали ворота.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide split" id="ideas" data-title="Пять идей" hidden>
+      <div>
+        <p class="eyebrow">От анализа к продукту</p>
+        <h2 tabindex="-1">Пять идей<br>из трека</h2>
+        <p class="lead">Из одной песни получились игра, дневники и звуковая карта.</p>
+      </div>
+      <div class="ideas">
+        <dl>
+          <div><dt>Оставь свет</dt><dd>Лампы открывают сцены из квартиры.</dd></div>
+          <div><dt>Два адреса</dt><dd>Дневник переездов по фото и звукам.</dd></div>
+          <div><dt>Что теперь важно</dt><dd>Ежегодные вопросы о том, что изменилось.</dd></div>
+          <div><dt>Свой маршрут</dt><dd>Звуковая карта прогулки по району.</dd></div>
+        </dl>
+        <div class="chosen"><p class="eyebrow">Выбранная идея</p><h3>Двор без ворот</h3><p>Образ двора легко представить. Он даёт игроку конкретное действие: посмотреть на одно место в двух временах.</p></div>
+      </div>
+    </section>
+
+    <section class="slide process" id="game" data-title="Как проходит игра" hidden>
+      <div class="process-heading"><p class="eyebrow">Сценарий</p><h2 tabindex="-1">Вернуться во двор</h2><p class="lead">Пройти знакомый путь и заметить, как меняется место.</p></div>
+      <ol class="steps">
+        <li><h3>Зайти</h3><p>Увидеть подъезд и площадку.</p></li>
+        <li><h3>Сменить время</h3><p>Переключить «Тогда» и «Сейчас».</p></li>
+        <li><h3>Открыть деталь</h3><p>Нажать на рюкзаки, ограду или окно.</p></li>
+        <li><h3>Сравнить</h3><p>Сдвинуть границу между кадрами.</p></li>
+      </ol>
+      <p class="closing-line">У игрока появляется повод вспомнить свой двор и то, что в нём изменилось.</p>
+    </section>
+
+    <section class="slide board" id="art" data-title="Рефборд и варианты" hidden>
+      <header class="section-head"><div><p class="eyebrow">Визуальная разработка</p><h2 tabindex="-1">Как выглядит двор</h2></div><p>Один ракурс, два состояния света. Контраст работает уже на уровне цвета и деталей.</p></header>
+      <div class="samples">
+        <figure><img src="./then.webp" alt="Площадка внутри жилого двора в тёплом свете"><figcaption><strong>Тогда</strong>Тёплый свет и открытая площадка.</figcaption></figure>
+        <figure><img src="./now.webp" alt="Тот же жилой двор в прохладном свете"><figcaption><strong>Сейчас</strong>Прохладный свет на площадке и фасадах.</figcaption></figure>
+        <figure><img src="./windows.webp" alt="Крупный план окон и фасада"><figcaption><strong>Объекты</strong>Окна, рюкзаки и ограда как точки памяти.</figcaption></figure>
+      </div>
+      <p class="references"><span>Рефборд в Figma</span> Фасады дворов, Firewatch, Florence, JuxtaposeJS. Среди вариантов ИИ были документальный кадр, архивный снимок и печатная графика.</p>
+    </section>
+
+    <section class="slide scene" id="scene" data-title="Попробовать двор" hidden>
+      <header class="section-head"><div><p class="eyebrow">Четыре состояния прототипа</p><h2 tabindex="-1">Один двор, два времени</h2></div><p>Выбери состояние. В режиме «Сравнение» передвигай границу пальцем, мышью или клавишами.</p></header>
+      <div class="demo">
+        <div class="scene-card">
+          <div id="compare" class="compare" data-mode="split">
+            <img class="now" src="./now.webp" alt="Площадка между жилыми домами в прохладном свете">
+            <img class="then" src="./then.webp" alt="Та же площадка в тёплом свете воспоминания">
+            <div class="scene-details" id="scene-details" aria-hidden="true">
+              <div class="scene-detail scene-bags" id="scene-bags" hidden>
+                <img src="./focus-bags.webp" alt=""><span>Рюкзаки</span>
+              </div>
+              <div class="scene-detail scene-fence" id="scene-fence" hidden>
+                <img src="./focus-fence.webp" alt=""><span>Ограда</span>
+              </div>
+              <div class="scene-detail scene-window" id="scene-window" hidden>
+                <img src="./focus-window.webp" alt=""><span>Окно</span>
+              </div>
+            </div>
+            <div class="scene-labels" aria-hidden="true"><span>Тогда</span><span>Сейчас</span></div>
+            <div class="divider" aria-hidden="true"><i></i></div>
+            <input id="time-range" type="range" min="0" max="100" value="48" aria-label="Граница между кадрами «Тогда» и «Сейчас»">
+            <div class="entry-note"><span>Двор без ворот</span></div>
+          </div>
+          <div class="modes" role="group" aria-label="Состояние макета">
+            <button type="button" data-mode="entry" aria-pressed="false">Вход</button>
+            <button type="button" data-mode="then" aria-pressed="false">Тогда</button>
+            <button type="button" data-mode="now" aria-pressed="false">Сейчас</button>
+            <button type="button" data-mode="split" aria-pressed="true">Сравнение</button>
+          </div>
+          <aside class="details" aria-labelledby="details-title">
+            <h3 id="details-title">Детали двора</h3>
+            <div class="detail-controls" role="group" aria-label="Показать или скрыть деталь на фото">
+              <button type="button" data-detail="bags" aria-pressed="false" aria-controls="scene-bags detail-copy">Рюкзаки</button>
+              <button type="button" data-detail="fence" aria-pressed="false" aria-controls="scene-fence detail-copy">Ограда</button>
+              <button type="button" data-detail="window" aria-pressed="false" aria-controls="scene-window detail-copy">Окно</button>
+            </div>
+            <p id="detail-copy" aria-live="polite">Нажми на деталь, чтобы она появилась на фото. Повторное нажатие её скроет.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide spread ending" id="work" data-title="Своя работа и выводы" hidden>
+      <div>
+        <p class="eyebrow">Итог</p>
+        <h2 tabindex="-1">Что получилось</h2>
+        <p class="lead">Из образа в песне выросла конкретная механика: сравнить знакомое место и собрать его историю по деталям.</p>
+        <a class="button primary" href="#scene">Открыть прототип</a>
+      </div>
+      <div class="conclusions">
+        <h3>Что проработал сам</h3>
+        <p>Выбрал идею двора, собрал порядок действий, задал один ракурс для двух времён. Решил, где разместить ползунок и как подсказать, что его можно двигать.</p>
+        <h3>Как справилась нейросеть</h3>
+        <p>ИИ помог выделить из песни образ двора, предложил пять направлений и несколько визуальных подходов. Общие идеи стали игрой после проработки сценария и управления.</p>
+        <div class="source-links"><a href="https://www.figma.com/design/CtgVjFHr5ZTiHxotESubue/Предпросмотр?node-id=29-5" target="_blank" rel="noopener">Исходная презентация в Figma</a><a href="#home">К обложке</a></div>
+        <p class="credits">Фото двора — <a href="https://commons.wikimedia.org/wiki/File:Around_Moscow_(31247098535).jpg" target="_blank" rel="noopener">Геннадий Грачёв / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>. Кадр обрезан, выполнена цветокоррекция и добавлены детали. Фотографии с Pexels — <a href="https://www.pexels.com/photo/facade-of-a-large-residential-building-in-city-12142213/" target="_blank" rel="noopener">Даниил</a>, <a href="https://www.pexels.com/photo/a-black-backpack-on-white-surface-13869858/" target="_blank" rel="noopener">Matheus Bertelli</a> и <a href="https://www.pexels.com/photo/clouds-over-buildings-in-city-16291606/" target="_blank" rel="noopener">«Clouds over Buildings in City»</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="navigation" aria-label="Управление презентацией">
+    <button id="previous" type="button">Назад</button>
+    <div id="progress" aria-label="Переход к слайду"></div>
+    <button id="next" type="button">Дальше</button>
+  </footer>
+  <dialog id="contents" aria-labelledby="contents-title">
+    <form method="dialog" class="dialog-head"><h2 id="contents-title">Слайды</h2><button aria-label="Закрыть меню">Закрыть</button></form>
+    <nav id="contents-links" aria-label="Оглавление"></nav>
+  </dialog>
+</body>
+</html>
